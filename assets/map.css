@@ -1,0 +1,60 @@
+.atlas-sheet{padding-bottom:2rem}
+.world-frame{margin:1.4rem 0 2rem;border:1px solid #a4afa3;background:#e1e8e2}
+.map-panel{width:100%;position:relative;overflow:hidden}
+.atlas-world{width:100%;height:auto;display:block;aspect-ratio:1000/397;touch-action:none;cursor:grab}
+.atlas-world.panning{cursor:grabbing}
+.atlas-world:focus-visible{outline:3px solid #694b59;outline-offset:-3px}
+.atlas-world .graticule{stroke:#b8c5bb;stroke-width:.5;vector-effect:non-scaling-stroke}
+.atlas-world .land{fill:#c2cbb9;stroke:#677d6e;stroke-width:.65;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.country-dot{cursor:pointer}
+.country-dot .hit{fill:transparent}
+.country-dot .ring{fill:#fff9eb;stroke:#664550;stroke-width:1.2}
+.country-dot .dot{fill:#664550}
+.country-dot text{font:bold 13px system-ui,sans-serif;fill:#3d302d;paint-order:stroke;stroke:#f7f4e9;stroke-width:3;stroke-linejoin:round}
+.country-dot:hover .ring,.country-dot:focus .ring{stroke:#281d21;stroke-width:3}
+.map-toolbar[hidden],#map-help[hidden]{display:none}
+.map-toolbar{padding:.15rem .9rem .8rem}
+.map-controls{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem}
+.map-controls button{background:#f7f5ed;color:#35493f;border:1px solid #99aa9d;border-radius:4px;padding:.35rem .8rem;min-width:2.6rem;min-height:2.6rem;font:inherit;cursor:pointer}
+.map-controls button:disabled{opacity:.5;cursor:default}
+.map-controls button:focus-visible{outline:2px solid #694b59}
+.map-controls output{font-variant-numeric:tabular-nums;color:#405247;margin-left:.35rem;font-size:.875rem}
+.map-caption{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;background:#f1f2e9;color:#48584c;border-top:1px solid #b4c2b4;padding:.65rem .9rem;font-size:.875rem}
+.map-key:before{content:"";display:inline-block;width:.65rem;height:.65rem;background:#664550;border:2px solid #fff8ec;border-radius:50%;box-shadow:0 0 0 1px #664550;margin-right:.55rem}
+.country-select{max-width:46rem}
+.country-select details{padding:.8rem 0;border-block:1px solid #c7cdc1}
+.country-select summary{cursor:pointer;font-weight:600}
+.country-select ul{margin:.55rem 0 0}
+.map-credit{font-size:.82rem;color:#526454;margin-top:1.2rem}
+@media(max-width:640px){.atlas-world{min-height:12rem}.country-dot text{font-size:19px}.country-dot .hit{r:23}.map-caption{font-size:.82rem}}
+.country-filter{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem;margin-top:1.4rem}
+.country-filter label{font-weight:600}
+.country-filter input{background:#fffdf8;border:1px solid #99aa9d;border-radius:4px;min-width:min(100%,17rem);font:inherit;padding:.4rem .7rem}
+.country-filter input:focus-visible{outline:2px solid #694b59}
+.country-filter[hidden],.country-select [hidden]{display:none}
+.map-result{font-size:.875rem;margin:0}
+.atlas-world .country-dot .ring{fill:#664550;stroke:#fff8ec;stroke-width:.9}
+.atlas-world .country-dot.wip .ring{fill:#f7f5ef;stroke:#536459;stroke-width:1.1}
+.country-dot text{opacity:0;pointer-events:none;font-size:11px}
+.country-dot.map-single-match text,.country-dot:hover text,.country-dot:focus text{opacity:1}
+.country-dot.map-unmatched{display:none}
+.country-dot:hover .ring,.country-dot:focus .ring,.country-dot.map-single-match .ring{r:5;stroke:#36222d;stroke-width:1.3}
+.map-key.wip:before{background:#fffdf6;box-shadow:0 0 0 1px #536459}
+.country-select{max-width:none}
+.country-select ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.35rem 1rem;list-style:none;padding:0}
+.country-select li{padding:.4rem .3rem .45rem}
+.country-select li small{display:block;font-size:.78rem;color:#526454;line-height:1.3}
+.country-select li:target{outline:2px solid #694b59;outline-offset:2px;scroll-margin-top:2rem}
+.stage-research{--stage:#006958;--edge:#fff9ed}
+.stage-active{--stage:#eaa030;--edge:#683f12}
+.stage-collected,.stage-open{--stage:#fffdf4;--edge:#5b615e}
+.stage-atlas{--stage:#3c61a3;--edge:#fff9ed}
+.stage-handoff{--stage:#804991;--edge:#fff9ed}
+.stage-proof{--stage:#271f33;--edge:#fff9ed}
+.atlas-world .country-dot[class*="stage-"] .ring{fill:var(--stage);stroke:var(--edge);stroke-width:1.1}
+.map-key[class*="stage-"]:before,.directory-stage:before{background:var(--stage);border:1px solid var(--edge);box-shadow:0 0 0 1px #617166}
+.directory-stage:before{content:"";display:inline-block;width:.55rem;height:.55rem;border-radius:50%;margin-right:.4rem}
+.map-caption{justify-content:flex-start;align-items:center}
+.map-updated{flex-basis:100%;font-size:.82rem}
+.country-filter select{background:#fffdf8;color:#35493f;border:1px solid #99aa9d;border-radius:4px;font:inherit;padding:.4rem .7rem}
+@media(max-width:640px){.country-dot .hit{r:7}.country-filter input{width:100%}}

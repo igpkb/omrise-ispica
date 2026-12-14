@@ -1,0 +1,62 @@
+.readpage {
+  width: min(100% - 2rem, 62rem);
+  margin: clamp(2.4rem, 6vw, 5rem) auto;
+  color: #302c29;
+}
+.readpage-head, .readpage-text, .readpage-ref {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+.readpage .kicker, .readpage .readpage-chapter {
+  font-family: system-ui, sans-serif;
+  font-size: .875rem;
+}
+.readpage .kicker {
+  color: #536358;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+}
+.readpage .readpage-chapter { margin: 1.6rem 0 .45rem; color: #684958; }
+.readpage h1, .readpage h2, .readpage blockquote {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: normal;
+}
+.readpage h1 {
+  margin: 0;
+  max-width: 15ch;
+  font-size: clamp(2.5rem, 6vw, 4.8rem);
+  line-height: 1.04;
+  letter-spacing: -.04em;
+  overflow-wrap: anywhere;
+}
+.readpage h2 { margin: 0 0 1rem; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.readpage .readpage-intro {
+  max-width: 56ch;
+  margin: 1.4rem 0 0;
+  font: 1.15rem/1.65 Georgia, 'Times New Roman', serif;
+}
+.readpage-figure { max-width: 50rem; margin: 2.5rem auto 3rem; }
+.readpage-figure a { display: block; }
+.readpage-figure img { display: block; width: 100%; height: auto; }
+.readpage-figure figcaption, .readpage-source {
+  color: #625b50;
+  font: .875rem/1.5 system-ui, sans-serif;
+}
+.readpage-figure figcaption { margin-top: .6rem; }
+.readpage-text blockquote {
+  margin: 1.3rem 0 1rem;
+  padding: .15rem 0 .15rem 1.5rem;
+  border-inline-start: 3px solid #8c6f5d;
+  font-size: clamp(1.125rem, 2.1vw, 1.45rem);
+  line-height: 1.55;
+}
+.readpage-text blockquote p { margin: 0; }
+.readpage-ref { margin-top: 2.75rem; padding-top: 1.65rem; border-top: 1px solid #c7c1b4; }
+.readpage-ref p { line-height: 1.55; }
+.readpage-links { display: flex; gap: .45rem 1.3rem; flex-wrap: wrap; }
+.readpage-links a { color: #3c594f; text-underline-offset: .18em; overflow-wrap: anywhere; }
+@media (max-width: 38rem) {
+  .readpage { width: min(100% - 1.5rem, 44rem); }
+  .readpage-figure { margin-block: 1.8rem 2rem; }
+  .readpage-text blockquote { padding-inline-start: 1rem; }
+}
